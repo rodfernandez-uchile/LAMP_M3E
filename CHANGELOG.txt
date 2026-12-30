@@ -14,6 +14,7 @@ Added
  - docs/LAMP_EQUIPMENT.md: limits of the instruments and their sources.
  - Getting started guide, installation notes and reference list.
  - MIT license, CITATION.cff and AUTHORS.md.
+ - Zenodo DOI added to the citation (after the release; the calculations are unchanged).
 Changed
  - M(T) starts at -180 C, the lower limit of the VFTB with liquid nitrogen (it was -150 C),
    and shows the whole Verwey transition. The drop of magnetite is now 7 % at 0.4 T, as

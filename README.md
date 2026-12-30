@@ -110,7 +110,11 @@ published values. They do not cover the interface.
 MIT License (see [LICENSE](LICENSE)), copyright (c) 2026 Rodrigo A. Fernández.
 **To cite LAMP_M3E** (details in [`CITATION.cff`](CITATION.cff)):
 
-> Fernández, R. A. (2026). *LAMP_M3E: Magnetic Minerals Mixtures Explorer* (Version 6.6.0) [Computer software]. <https://github.com/rodfernandez-uchile/LAMP_M3E>
+> Fernández, R. A. (2026). *LAMP_M3E: Magnetic Minerals Mixtures Explorer* (Version 6.6.0) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25811860>
+
+This DOI covers all versions and leads to the newest one. To cite version 6.6.0
+exactly, use <https://doi.org/10.5281/zenodo.25811861>. Source code:
+<https://github.com/rodfernandez-uchile/LAMP_M3E>
 
 Cite also the scientific sources of the values you use:
 [`references/REFERENCES_APA7.md`](references/REFERENCES_APA7.md).

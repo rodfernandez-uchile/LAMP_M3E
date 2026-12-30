@@ -15,6 +15,14 @@ authors:
     given-names: "Rodrigo A."
     affiliation: "Departamento de Geología, Universidad de Chile"
     orcid: "https://orcid.org/0000-0003-4226-6010"
+doi: 10.5281/zenodo.25811860
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25811860
+    description: "All versions (leads to the newest one)"
+  - type: doi
+    value: 10.5281/zenodo.25811861
+    description: "Version 6.6.0"
 repository-code: "https://github.com/rodfernandez-uchile/LAMP_M3E"
 url: "https://github.com/rodfernandez-uchile/LAMP_M3E"
 keywords: [rock magnetism, environmental magnetism, paleomagnetism, magnetic minerals, sediments, forward model, teaching, MATLAB]

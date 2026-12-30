@@ -24,6 +24,7 @@ function LAMP_M3E
 %     https://orcid.org/0000-0003-4226-6010
 %
 %   Code:    https://github.com/rodfernandez-uchile/LAMP_M3E
+%   DOI:     https://doi.org/10.5281/zenodo.25811860 (all versions)
 %   License: MIT (see LICENSE). To cite it, see CITATION.cff.
 %
 %   Documentation:
@@ -10677,7 +10678,9 @@ switch topic
             ''
             'How to cite (APA 7)'
             'Fernández, R. A. (2026). LAMP_M3E: Magnetic Minerals Mixtures Explorer (Version 6.6.0) [Computer software].'
-            '  https://github.com/rodfernandez-uchile/LAMP_M3E'
+            '  Zenodo. https://doi.org/10.5281/zenodo.25811860'
+            '- This DOI covers all versions. For version 6.6.0 exactly, use https://doi.org/10.5281/zenodo.25811861'
+            '- Source code: https://github.com/rodfernandez-uchile/LAMP_M3E'
             '- Cite also the scientific sources of the values you use (Help > References).'
             ''
             'License'
