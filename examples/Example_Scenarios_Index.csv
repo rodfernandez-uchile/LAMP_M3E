@@ -1,0 +1,15 @@
+Example,Focus,Recommended tabs to inspect,Expected behavior
+Balanced sediment,Mixed ferrimagnetic/hard/para/dia baseline,"0,1,2,5,7,8,11",Moderate mixed response with ferrimagnetic dominance
+SP-rich pedogenic,Fine relaxing grains,"0,1,2,6",Higher frequency dependence and SP/nonlinear contribution
+SD/biogenic magnetite,Stable SD ferrimagnetic carrier,"1,3,4,5,6,12",Higher ARM efficiency and SD-like/coercivity signatures
+Hard mineral rich,Hematite/goethite-like hard components,"5,7,8,9,10,11",Higher hard-axis/remanence persistence and high-T markers
+Paramagnetic clay rich,Paramagnetic dilution/fabric proxy,"1,2,3",High para contribution; weak remanence
+Iron sulfide rich,Greigite/pyrrhotite-style intermediate behavior,"5,8,9,11",Intermediate coercivity and alteration-prone thermal intervals
+Marine clay + biogenic,Clay/biogenic-rich marine endmember with dilute SD magnetite,"0,1,3,5,6,8,11",Low bulk magnetic concentration; fine SD carrier and strong para/dia dilution
+Marine silt-VF sand,Coarser marine siliciclastic texture and detrital ferrimagnets,"0,2,4,5,7",Broader PSD-MD response and higher quartz/calcite contribution
+Marine volcanic,Volcanic siliciclastic provenance,"0,2,4,5,9,10",Stronger magnetite/titanomagnetite response with PSD-MD character
+Marine granitoid,Granitoid siliciclastic provenance,"0,1,2,3,5",Quartz/paramagnetic-silicate rich and magnetically dilute
+Fine glacial,Fine fresh glacial-flour endmember,"0,1,2,4,5,7",Magnetite/titanomagnetite-rich PSD mixture with fine detrital carriers
+Glacimarine,Glacial detritus mixed with marine clay/biogenic material,"0,1,3,5,8,11",Intermediate glacial-marine dilution and mixed SD-PSD carriers
+Hemipelagic,Mixed terrigenous and biogenic marine sediment,"0,1,3,5,6,11",Moderate dilution with fine SD/PSD magnetite and possible greigite
+Pelagic + biogenic,Carbonate/silica-rich pelagic endmember,"0,1,3,5,6,8",Very dilute terrigenous fraction with SD-rich biogenic magnetite hypothesis

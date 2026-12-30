@@ -1,0 +1,18 @@
+Column,Description
+Timestamp,Timestamp of the log action
+Action,SessionCreated SessionLoaded SessionClosed ApplicationClosed or other action
+UserID,Persistent user identifier
+UserName,User display name
+ProjectID,Persistent project identifier
+ProjectName,Project display name
+SessionID,Persistent session identifier
+SessionName,Session display name
+SessionStart,App activation/start timestamp for this session
+SessionEnd,Close timestamp when applicable
+Experiments,Selected or summarized experiment context
+NumberOfFiles,Reserved for future importer statistics
+NumberOfSamples,Reserved for future importer statistics
+Reserved,Reserved compatibility field
+AppVersion,LAMP application version
+Status,Active closed or other status
+Notes,Free-text provenance note

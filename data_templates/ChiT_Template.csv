@@ -1,0 +1,2 @@
+SampleID,CoreID,Depth_cm,Instrument,Temperature_C,Chi,Chi_unit,RunDirection,Atmosphere,Notes
+ExampleSample,CORE01,125,,,,,,

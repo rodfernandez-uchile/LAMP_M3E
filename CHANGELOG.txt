@@ -1,0 +1,190 @@
+LAMP_M3E - CHANGELOG
+====================
+
+v6.6.0 - 2026-12-30
+-------------------
+First public release. The program is renamed LAMP_M3E, Magnetic Minerals Mixtures Explorer
+(formerly LAMP Magnetic Mineral Mixture Explorer). Calculations are the same as in v6.5.11,
+except M(T) (Tab 10) and the lower limit of chi(T) (Tab 9).
+Under development: modules to import and use laboratory data. This version imports only
+Bartington MS2B dual-frequency files.
+Added
+ - Help tab: new section "Credits" (authorship, license, how to cite).
+ - Manual "Magnetic Minerals and Their Properties" (docs), revised for publication.
+ - docs/LAMP_EQUIPMENT.md: limits of the instruments and their sources.
+ - Getting started guide, installation notes and reference list.
+ - MIT license, CITATION.cff and AUTHORS.md.
+Changed
+ - M(T) starts at -180 C, the lower limit of the VFTB with liquid nitrogen (it was -150 C),
+   and shows the whole Verwey transition. The drop of magnetite is now 7 % at 0.4 T, as
+   measured by Ozdemir (2000), and depends on the field (it was 33 % in any field). Below
+   20 C, Ms rises smoothly; this removes a false derivative peak near 40 C.
+ - chi(T) starts at -192 C, the limit of the CS-L (it was -196 C).
+ - IRM steps start at 3 mT, the lowest field of the IM-10-30 (they started at 1 mT).
+ - Limits of the instruments revised with the manuals: docs/LAMP_EQUIPMENT.md.
+ - Help, tab texts, comments and guides revised.
+ - Main file renamed LAMP_M3E.m. Mixtures, scenarios and workspaces saved with earlier
+   versions can still be loaded.
+Fixed
+ - Menus, labels and plots no longer overlap when the window size changes (for example the
+   menu "Domain plot mineral" in Tab 0). On small screens the window scrolls.
+ - Bar values in Tab 1 no longer cover the plot title. Narrow labels and buttons widened.
+ - Reference list: DOI of Lowrie (1990) corrected. The source of the exponent 0.43 of the
+   magnetization curve of magnetite is Dunlop & Ozdemir (1997).
+Removed
+ - 14 functions that were no longer used.
+
+v6.5.11 - 2026-12-28
+--------------------
+Fixed
+ - Absolute Ms and loop Mrs no longer depend on the anisotropy controls. In v6.5.1 to
+   v6.5.10 they were 9 % too high at the default settings. Ratios, coercivities and
+   remanence tabs were not affected.
+
+v6.5.10 - 2026-12-28
+--------------------
+Added
+ - Titanomagnetite composition selector (TM10 to TM60, default TM35). Curie temperature,
+   Ms, susceptibility, field dependence, density, coercivity and domain limits now belong
+   to one composition.
+
+v6.5.9 and v6.5.9.1 - 2026-12-28
+--------------------------------
+Added
+ - ARM in absolute units: ARM, chiARM, chiARM/SIRM, ARM/SIRM and chiARM/chi.
+ - Student guide to Ms, Mrs, Hc and Hcr in Tab 4 and Help.
+Fixed
+ - ARM/SIRM and chiARM/chi of earlier versions were ratios of normalized curves and did not
+   depend on grain size. Values noted from those versions should not be used.
+
+v6.5.8 - 2026-12-28
+-------------------
+Added
+ - Superparamagnetic goethite.
+Changed
+ - Stable SD, PSD, MD and Hard grains no longer contribute to frequency dependence.
+ - The stable fraction of each component is averaged over its grain-size distribution.
+Fixed
+ - Coercivity of PSD and MD columns used sizes from the edge of the size distribution.
+ - Goethite now loses its remanence by its Neel temperature, 120 C (before, 300 C).
+
+v6.5.7 - 2026-12-01
+-------------------
+Changed
+ - AMS is the sum of one tensor per mineral and domain state, with normal and inverse
+   fabrics.
+
+v6.5.6 - 2026-12-01
+-------------------
+Changed
+ - Lowrie test calculated as vectors for randomly oriented grains.
+
+v6.5.5 - 2026-12-01
+-------------------
+Changed
+ - Field-dependent susceptibility: Rayleigh law for grains with domain walls, Langevin
+   behavior for superparamagnetic grains. Tab 2 reports kHd (30-300 A/m).
+
+v6.5.4 - 2026-12-01
+-------------------
+Added
+ - Superparamagnetic hematite.
+Changed
+ - chi(f) of superparamagnetic grains is averaged over their size distribution.
+
+v6.5.3 - 2026-12-01
+-------------------
+Added
+ - Abundance basis "Magnetic fraction %" (default) and estimate of the concentration of
+   magnetic minerals from a measured mass susceptibility.
+ - Table with the share of each mineral in mass, susceptibility, Ms and SIRM.
+
+v6.5.2 - 2026-12-01
+-------------------
+Added
+ - Tab 4: slope-corrected Ms, Mrs and Hc, selectable Day-plot limits, table to compare the
+   model with measured values.
+
+v6.5.1 - 2026-11-30
+-------------------
+Changed
+ - Ms, susceptibility, Mrs/Ms and coercivity of each mineral taken from published values.
+   Results boxes and exports give absolute values.
+ - One grain-size law for coercivity, used by all remanence and hysteresis tabs.
+
+v6.4.4 and v6.4.4.1 - 2026-11-27 to 2026-11-30
+----------------------------------------------
+Changed
+ - Hysteresis loop, Hc and Hcr calculated from the coercivity distributions of the IRM.
+Fixed
+ - HIRM had the wrong sign.
+ - Hc was equal to the maximum field in mixtures without paramagnetic or diamagnetic rows.
+
+v6.4.3 to v6.4.3.3 - 2026-10-05 to 2026-11-27
+---------------------------------------------
+Added
+ - Blocking temperature from grain size and holding time, with an anisotropy that decreases
+   on heating. The plateau time of each heating step is entered in minutes (Tab 8).
+ - Equivalent curve for 100 000 years.
+Changed
+ - Thermal and Lowrie curves are divided by the remanence at 20 C, so they start at 1.
+
+v6.4.1 and v6.4.2 - 2026-09-21
+------------------------------
+Added
+ - Coercivity depends on grain size.
+Changed
+ - Derivative curves of chi(T) share one scale, so peak heights depend on the mixture.
+
+v6.3 to v6.3.6 - 2026-09-20 to 2026-09-21
+-----------------------------------------
+Added
+ - Derivative of the cooling curve in chi(T); adjustable smoothing of derivative curves.
+ - Sources for the limits of the TD-48, JR-6 and IM-10-30.
+Changed
+ - AF demagnetization uses the same coercivity distribution as the IRM.
+ - The exponent of the magnetization curve is set per mineral.
+
+v6.0 to v6.2 - 2026-07-24
+-------------------------
+Added
+ - Workspaces with users, projects and sessions; location and sample registries.
+ - Import of Bartington MS2B dual-frequency data, with replicate statistics, and overlay on
+   Tab 1.
+
+v5.8 to v5.20 - May to July 2026
+--------------------------------
+Added
+ - Component curves for chi(H), ARM carriers and Lowrie residuals; AMS ellipsoid; Day-plot
+   regions; GAP peak markers.
+ - Quick guide and Workflow in the Help tab; checked export with manifest and summary.
+ - Example mixtures and scenarios, templates for measured data, eight sediment presets.
+
+v5.0 to v5.7 - 2026-05-03 to 2026-05-06
+---------------------------------------
+Added
+ - Mineral library with densities; abundance as relative, volume or mass per cent; checks of
+   mineral and domain combinations.
+ - Tab 0 with grain-size distributions and gradual limits between domain states.
+ - Shape model based on ellipsoids; library of transition temperatures.
+
+v4.0 to v4.12 - 2026-04-30 to 2026-05-03
+----------------------------------------
+Added
+ - Tabs for chi(H), chi(T) and the Lowrie test; editable step lists; instrument limits.
+ - Saved mixtures and scenarios; export of results; Help tab.
+
+v1 to v3 - 2026-04-25 to 2026-04-29
+-----------------------------------
+ - First versions of the interface.
+
+
+KNOWN LIMITS
+------------
+ - The model has not been calibrated with measured samples.
+ - Grains do not interact, and vortex-state physics is not included.
+ - The shapes of the chi(T) and M(T) curves are simplified. FORC is a schematic drawing.
+ - The shape factor applied to IRM is not applied to AF demagnetization. The effect on
+   normalized curves is small.
+ - Only Bartington MS2B files can be imported.
+ See docs/MODEL_IMPLEMENTATION.md.

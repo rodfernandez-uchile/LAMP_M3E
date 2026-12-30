@@ -1,0 +1,2 @@
+SessionName,SampleID,CoreID,Depth_cm,SubsampleID,Lithology_or_facies,Mass_g,Volume_cm3,Preparation,ExperimentType,Instrument,Operator,Date_YYYYMMDD,Notes
+LAMP_Test01,CORE01_125cm,CORE01,125,A,muddy laminated facies,,,plastic cube/powder,screening,KLY5,operator,20260511,example row; edit before use

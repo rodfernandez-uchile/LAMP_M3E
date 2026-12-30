@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use LAMP_M3E, please cite it as below, and cite the scientific sources of the values you use (see references/REFERENCES_APA7.md)."
+type: software
+title: "LAMP_M3E: Magnetic Minerals Mixtures Explorer"
+abstract: >-
+  MATLAB app that predicts rock-magnetic measurements (susceptibility, AMS,
+  hysteresis, IRM, ARM, AF and thermal demagnetization, Lowrie test, chi(T)
+  and M(T)) for mixtures of magnetic minerals, grain sizes and shapes.
+  Written for teaching and for planning experiments.
+version: "6.6.0"
+license: MIT
+date-released: "2026-12-30"
+authors:
+  - family-names: "Fernández"
+    given-names: "Rodrigo A."
+    affiliation: "Departamento de Geología, Universidad de Chile"
+    orcid: "https://orcid.org/0000-0003-4226-6010"
+repository-code: "https://github.com/rodfernandez-uchile/LAMP_M3E"
+url: "https://github.com/rodfernandez-uchile/LAMP_M3E"
+keywords: [rock magnetism, environmental magnetism, paleomagnetism, magnetic minerals, sediments, forward model, teaching, MATLAB]

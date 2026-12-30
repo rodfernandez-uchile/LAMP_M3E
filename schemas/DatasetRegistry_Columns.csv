@@ -1,0 +1,1 @@
+DatasetID,FileID,UserID,ProjectID,SessionID,Equipment,Experiment,LocationCode,SampleCode,SubsampleCode,AliquotCode,SourceFile,RawCopyPath,StandardizedFile,DerivedFile,MeasurementBasis,InputUnit,ImportProfile,ImporterVersion,ValidationStatus,QCFlags,ImportedAt,ModifiedAt

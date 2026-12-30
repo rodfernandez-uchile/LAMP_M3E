@@ -1,0 +1,19 @@
+FileName,CreatedBy,Description
+ExportManifest.csv,Export all,Manifest of all written export tables with rows columns variables and status
+ExportSessionSummary.csv,Export all,High-level run summary including app version timestamp abundance basis warnings and table count
+ExportREADME.txt,Export all,Human-readable description of export package contents
+MixtureMetadata.csv,Export all,Applied mixture percentages basis densities shape and domain-size metadata
+MineralParameterLibrary.csv,Export all,Mineral parameter library including densities classes and compatibility metadata
+InstrumentMetadata.csv,Export all,Instrument registry metadata and limits used by the app
+RunWarnings.csv,Export all,Current warnings produced by validation checks
+GrainSizeDistribution.csv,Export all,Tab 0 grain-size distribution table
+GrainSizeStats.csv,Export all,Mixture/mineral grain-size statistics
+GrainDomainProfiles.csv,Export all,Soft domain-boundary profiles for selected grain-size visualization
+DomainSizeModel.csv,Export all,Domain probabilities derived from grain-size model
+ShapeModel.csv,Export all,ShapeID aspect-ratio and ellipsoid proxy metadata
+ThermalMarkerLibrary.csv,Export all,Cited reference marker table for thermal and low-temperature plots
+FieldDependentChiSummary.csv,Export all,Tab 2 chi(H) decomposition summary
+ARMCarrierContribution.csv,Export all,Tab 6 ARM carrier-contribution summary
+LowrieKeyTemperatureSummary.csv,Export all,Tab 11 key-temperature residual fractions
+NeelBrownBlocking.csv,Export all,Néel-Brown blocking/relaxation helper outputs
+CLGCoercivityComponents.csv,Export all,CLG coercivity helper outputs

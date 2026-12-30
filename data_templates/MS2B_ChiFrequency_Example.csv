@@ -1,0 +1,4 @@
+LocationCode,Sample,SubsampleCode,Volume_cc,Weight_g,Depth_cm,LF_Bulk-1,LF_Bulk-2,LF_Bulk-3,HF_Bulk-1,HF_Bulk-2,HF_Bulk-3,Notes
+SITE01,SITE01-001,SITE01-001-a,10.0,15.0,12.5,11.8,12.0,12.2,10.6,10.8,11.0,Complete paired example
+SITE01,SITE01-002,SITE01-002-a,10.2,15.4,22.5,19.8,20.0,20.2,18.8,19.0,19.2,Complete paired example
+SITE02,SITE02-003,SITE02-003-a,,13.8,32.5,8.0,,8.2,8.1,8.0,,Intentional missing values/QC test

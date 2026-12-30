@@ -1,0 +1,19 @@
+# LAMP_M3E: keep MATLAB temporary files, results and laboratory data out of Git
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+/exports/
+/mixtures/LAMP_*.txt
+/users/
+/projects/
+/data/
+/manuals/
+/tests/app_functions.m
+__pycache__/
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

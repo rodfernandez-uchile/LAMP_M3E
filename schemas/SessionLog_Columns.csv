@@ -1,0 +1,16 @@
+Column,Description
+Timestamp,Timestamp of action
+Action,Action name
+UserID,Persistent user identifier
+ProjectID,Persistent project identifier
+SessionID,Persistent session identifier
+Equipment,Selected equipment
+Experiment,Selected experiment
+SourceFile,Original source file when applicable
+DatasetID,Future persistent imported-dataset identifier
+SampleCount,Number of imported samples
+ValidationStatus,Future import validation result
+Warnings,Future import warnings
+OutputFile,Created output file or folder
+AppVersion,LAMP application version
+Notes,Action note

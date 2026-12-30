@@ -1,0 +1,2 @@
+LocationCode,Sample,SubsampleCode,Volume_cc,Weight_g,Depth_cm,LF_Bulk-1,LF_Bulk-2,LF_Bulk-3,HF_Bulk-1,HF_Bulk-2,HF_Bulk-3,Notes
+SITE01,SITE01-001,SITE01-001-a,10.0,15.0,12.5,,,,,,,Example only

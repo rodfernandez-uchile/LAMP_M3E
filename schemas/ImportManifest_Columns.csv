@@ -1,0 +1,18 @@
+Column,Description
+Timestamp,Import timestamp
+FileID,Persistent source-file identifier
+OriginalFileName,Original laboratory filename
+OriginalPath,Original selected path
+RawCopyPath,Preserved raw-copy path
+FileSize_bytes,File size
+SHA256,File-content hash
+Worksheet,Selected worksheet or table
+ImporterVersion,Importer implementation version
+Equipment,LAMP equipment identifier
+Experiment,Experiment identifier
+DetectedUnits,Detected and confirmed units
+ColumnMappingProfile,Saved mapping profile or inline mapping name
+ValidationStatus,Passed warning or failed
+Warnings,Validation and QC warnings
+StandardizedOutput,Standardized long-format output path
+DerivedOutput,Derived statistics output path

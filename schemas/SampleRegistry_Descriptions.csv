@@ -1,0 +1,19 @@
+Column,Description
+LocationCode,Required sampling-location code
+SampleCode,Primary sample code
+SubsampleCode,Optional subsample code such as sample-a
+AliquotCode,Optional experiment-specific aliquot code
+ParentSampleCode,Explicit parent sample relationship
+CoreCode,Sediment-core identifier
+Depth_cm,Sample depth in centimeters
+MaterialType,Sediment rock soil or other material
+Facies,Sedimentary facies
+Lithology,Lithological description
+Volume_cc,Sample volume in cubic centimeters
+Weight_g,Sample mass in grams
+TreatmentState,Untreated ARM IRM AF-heated or other state
+DestructiveExperiment,Experiment that consumed or altered the aliquot
+AvailableForReuse,True false or unknown
+Notes,Free-text notes
+CreatedAt,Creation timestamp
+ModifiedAt,Last modification timestamp

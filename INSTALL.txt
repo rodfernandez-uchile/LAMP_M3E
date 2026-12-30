@@ -1,0 +1,54 @@
+LAMP_M3E v6.6.0 - INSTALLATION
+===============================================================================
+You need MATLAB R2023a or later. No toolboxes are needed.
+
+1. On the GitHub page choose Code > Download ZIP (or download a release) and
+   extract the file, for example to C:\LAMP_M3E . Keep all the folders together.
+2. In MATLAB, open that folder as the Current Folder.
+3. Type in the Command Window:
+
+        LAMP_M3E
+
+   The window opens with an example mixture.
+
+Next step: docs/QUICK_START.md, or the Quick guide in the Help tab.
+
+
+WHERE YOUR FILES ARE SAVED
+-------------------------------------------------------------------------------
+- Mixtures, scenarios and exported tables are saved in the folders mixtures,
+  scenarios and exports next to LAMP_M3E.m, or in the active session if you
+  use a workspace.
+- Modules to import and use laboratory data are under development. This version
+  imports only Bartington MS2B dual-frequency files.
+- For measured data, choose a workspace folder outside the program folder
+  (Workspace tab), so that an update does not touch your data.
+
+
+PROBLEMS?
+-------------------------------------------------------------------------------
+- "Unrecognized function or variable 'LAMP_M3E'": the Current Folder is not the
+  one that contains LAMP_M3E.m.
+- "Logo not found": LAMP_M3E.m was copied or moved without its folders. Run it
+  from its own folder. To start it from any folder, do not copy the file; add
+  its folder to the MATLAB path (Home > Set Path > Add Folder).
+- Text or buttons are cut off: maximize the window. The window was designed for
+  1660 x 900 pixels; below 90 % of this size it shows scroll bars.
+- To report a problem, open an issue at
+  https://github.com/rodfernandez-uchile/LAMP_M3E/issues and include the
+  message, your MATLAB version and the scenario file.
+
+
+NUMERICAL TESTS (OPTIONAL)
+-------------------------------------------------------------------------------
+The tests need Python 3 and GNU Octave, not MATLAB. See tests/README.md.
+
+
+AUTHORSHIP
+-------------------------------------------------------------------------------
+Rodrigo A. Fernández conceived, designed and directed the project, manually
+wrote the initial code, and tested every version. The final version of the
+code, GUI implementation, and documentation were written and cross-checked
+with assistance from ChatGPT and Claude.
+Universidad de Chile
+https://orcid.org/0000-0003-4226-6010

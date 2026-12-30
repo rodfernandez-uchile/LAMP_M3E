@@ -1,0 +1,6 @@
+# Line endings: Git stores text files with LF.
+* text=auto
+*.png binary
+*.mat binary
+*.docx binary
+*.pdf binary
